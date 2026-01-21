@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+body {
+  color: #0f172a;
+  background-color: #f5f6f8;
+}
+
+.divider {
+  border-color: #e5e7eb;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+.step-active-bg {
+  background-color: #eef4ff;
+}
